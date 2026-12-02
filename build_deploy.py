@@ -89,3 +89,14 @@ open(os.path.join(D, 'gyik', 'index.html'), 'w').write(
     '<script>location.replace("/#gyik")</script>\n'
     '<meta http-equiv="refresh" content="0; url=/#gyik"></head>\n'
     '<body><a href="/#gyik">Tovább a gyakori kérdésekhez</a></body></html>\n')
+
+# /kerdoiv -> onboarding kérdőív (a cél az űrlap cseréjekor itt módosítható)
+FORM_URL = 'https://forms.clickup.com/1500540000003375/f/1amqeruqt9f-912/RZRX5W2NBCI0KOSBGL'
+os.makedirs(os.path.join(D, 'kerdoiv'), exist_ok=True)
+open(os.path.join(D, 'kerdoiv', 'index.html'), 'w').write(
+    '<!doctype html>\n<html lang="hu"><head><meta charset="utf-8"><title>Kérdőív · SparkGen Studio</title>\n'
+    '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+    '<meta name="robots" content="noindex">\n'
+    f'<script>location.replace("{FORM_URL}")</script>\n'
+    f'<meta http-equiv="refresh" content="0; url={FORM_URL}"></head>\n'
+    f'<body><a href="{FORM_URL}">Tovább a kérdőívhez</a></body></html>\n')
