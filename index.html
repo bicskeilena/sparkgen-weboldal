@@ -326,14 +326,15 @@ footer ul a{display:inline-block;padding-block:12px}
 /* phone: show the lead card before the long intro */
 @media (max-width:900px){.hero{row-gap:0}.hero>.intro{display:contents}.hero>.intro>*{order:2}.hero>.intro>h1,.hero>.intro>.sub-lead,.hero>.intro>.guarantee{order:0}.hero>.card-col{order:1;margin-top:28px}}
 .foot-contact .me{display:block;width:96px;height:96px;border-radius:50%;object-fit:cover;margin-bottom:20px}
-main section[id]{scroll-margin-top:80px}
+main section[id],#irj{scroll-margin-top:80px}
 .menu{display:flex;gap:clamp(14px,2.4vw,30px);font-family:var(--font-display);font-weight:500;font-size:.95rem;white-space:nowrap}
 .menu a{color:var(--ink);text-decoration:none;padding-block:10px}
+@media (max-width:860px){.menu a{padding-block:6px}}
 .menu a:hover{color:var(--blue-text)}
 @media (max-width:860px){
   .nav{flex-wrap:wrap;height:auto;row-gap:0;padding-block:10px 0}
-  .menu{order:3;width:100%;overflow-x:auto;gap:10px;justify-content:space-between;font-size:.875rem;scrollbar-width:none}
-  main section[id]{scroll-margin-top:124px}
+  .menu{order:3;width:100%;flex-wrap:wrap;gap:0 18px;justify-content:flex-start;font-size:.875rem;scrollbar-width:none}
+  main section[id],#irj{scroll-margin-top:164px}
 }
 </style>
 
@@ -348,7 +349,7 @@ main section[id]{scroll-margin-top:80px}
 <header class="site">
   <div class="wide nav">
     <a class="logo" href="#top" aria-label="SparkGen Studio"><span class="l1">sparkgen</span><span class="l2">studio</span><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#sparkle"/></svg></a>
-    <nav class="menu" aria-label="Fejezetek"><a href="#miert">Miért velem</a><a href="#folyamat">Folyamat</a><a href="#extra">Extrák</a><a href="#kinek">Kinek szól</a><a href="#gyik">GYIK</a></nav>
+    <nav class="menu" aria-label="Fejezetek"><a href="#miert">Együttműködés</a><a href="#folyamat">Folyamat</a><a href="#extra">Extrák</a><a href="#kinek">Kinek szól</a><a href="#gyik">GYIK</a><a href="#irj">Kapcsolat</a></nav>
     <a class="nav-mail" href="#irj">info@sparkgen.hu</a>
   </div>
 </header>
