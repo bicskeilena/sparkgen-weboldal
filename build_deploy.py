@@ -50,7 +50,7 @@ def meta(title, desc, url):
 
 def fix_links(b):
     b = b.replace('https://sparkgen.hu/', '/')
-    b = b.replace('href="#irj"', 'href="mailto:info@sparkgen.hu"')
+    b = b.replace('href="#irj"', 'href="mailto:info@sparkgen.hu?subject=%C3%89rdekl%C5%91d%C3%A9s%3A%20lead%20gener%C3%A1l%C3%A1s%20egy%C3%BCttm%C5%B1k%C3%B6d%C3%A9s"')
     b = b.replace('<a href="#top">Impresszum</a>', '<a href="/impresszum/">Impresszum</a>')
     b = b.replace('<a href="#top">Adatkezelés</a>', '<a href="/adatkezeles/">Adatkezelés</a>')
     b = b.replace('<a href="#top">Tájékoztató az üzleti megkeresésekről</a>', '<a href="/adatkezeles/#megkeresesek">Tájékoztató az üzleti megkeresésekről</a>')
