@@ -383,6 +383,16 @@ main section[id],#irj{scroll-margin-top:80px}
 .signs input{appearance:none;-webkit-appearance:none;width:24px;height:24px;margin:0;border:2px solid var(--blue);border-radius:6px;cursor:pointer;display:grid;place-items:center}
 .signs input:checked{background:var(--blue)}
 .signs input:checked::after{content:"";width:6px;height:12px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translateY(-2px) rotate(45deg)}
+/* phone fixes: comparison table fits, phase labels sit above the step */
+@media (max-width:640px){
+  .io{min-width:0}
+  .io-row{grid-template-columns:1fr 1fr}
+  .io-row>span{padding:12px 10px;font-size:.95rem}
+  .io-row>span:first-child{grid-column:1/-1;padding:16px 0 6px}
+  .io-head>span:first-child{display:none}
+  .io-head>span{font-size:1rem}
+}
+@media (max-width:860px){.journey li{display:flex;flex-direction:column}.journey li[data-phase]::after{order:-1}}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
