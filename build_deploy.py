@@ -80,3 +80,12 @@ open(os.path.join(D, '.nojekyll'), 'w').write('')
 for f in os.listdir(os.path.join(here, 'static')):
     shutil.copy(os.path.join(here, 'static', f), os.path.join(D, f))
 print('built: index, adatkezeles, impresszum -> docs/')
+
+# /gyik -> a főoldal GYIK szekciója
+os.makedirs(os.path.join(D, 'gyik'), exist_ok=True)
+open(os.path.join(D, 'gyik', 'index.html'), 'w').write(
+    '<!doctype html>\n<html lang="hu"><head><meta charset="utf-8"><title>GYIK · SparkGen Studio</title>\n'
+    '<meta name="robots" content="noindex"><link rel="canonical" href="https://sparkgen.hu/">\n'
+    '<script>location.replace("/#gyik")</script>\n'
+    '<meta http-equiv="refresh" content="0; url=/#gyik"></head>\n'
+    '<body><a href="/#gyik">Tovább a gyakori kérdésekhez</a></body></html>\n')
