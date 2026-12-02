@@ -326,7 +326,15 @@ footer ul a{display:inline-block;padding-block:12px}
 /* phone: show the lead card before the long intro */
 @media (max-width:900px){.hero{row-gap:0}.hero>.intro{display:contents}.hero>.intro>*{order:2}.hero>.intro>h1,.hero>.intro>.sub-lead,.hero>.intro>.guarantee{order:0}.hero>.card-col{order:1;margin-top:28px}}
 .foot-contact .me{display:block;width:96px;height:96px;border-radius:50%;object-fit:cover;margin-bottom:20px}
-#gyik{scroll-margin-top:80px}
+main section[id]{scroll-margin-top:80px}
+.menu{display:flex;gap:clamp(14px,2.4vw,30px);font-family:var(--font-display);font-weight:500;font-size:.95rem;white-space:nowrap}
+.menu a{color:var(--ink);text-decoration:none;padding-block:10px}
+.menu a:hover{color:var(--blue-text)}
+@media (max-width:860px){
+  .nav{flex-wrap:wrap;height:auto;row-gap:0;padding-block:10px 0}
+  .menu{order:3;width:100%;overflow-x:auto;gap:10px;justify-content:space-between;font-size:.875rem;scrollbar-width:none}
+  main section[id]{scroll-margin-top:124px}
+}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -340,6 +348,7 @@ footer ul a{display:inline-block;padding-block:12px}
 <header class="site">
   <div class="wide nav">
     <a class="logo" href="#top" aria-label="SparkGen Studio"><span class="l1">sparkgen</span><span class="l2">studio</span><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#sparkle"/></svg></a>
+    <nav class="menu" aria-label="Fejezetek"><a href="#miert">Miért velem</a><a href="#folyamat">Folyamat</a><a href="#extra">Extrák</a><a href="#kinek">Kinek szól</a><a href="#gyik">GYIK</a></nav>
     <a class="nav-mail" href="#irj">info@sparkgen.hu</a>
   </div>
 </header>
@@ -628,4 +637,6 @@ footer ul a{display:inline-block;padding-block:12px}
     });
   });
 })();
+// közvetlen linknél (pl. /gyik) azonnal a megfelelő részre ugrunk
+addEventListener('load',function(){var el=location.hash&&document.getElementById(location.hash.slice(1));if(el)setTimeout(function(){el.scrollIntoView({behavior:'instant'})},50)});
 </script>
