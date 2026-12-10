@@ -57,9 +57,12 @@ def fix_links(b):
     b = b.replace('class="logo" href="#top"', 'class="logo" href="/"')
     return b
 
+# GoatCounter: süti nélküli látogatottságmérő (sparkgen.goatcounter.com)
+COUNTER = '<script data-goatcounter="https://sparkgen.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+
 def page(title, desc, url, h, b):
     h = h.replace('<title>SparkGen Studio</title>', f'<title>{title}</title>')
-    return meta(title, desc, url) + h + '\n</head>\n<body>\n' + b.strip() + '\n</body>\n</html>\n'
+    return meta(title, desc, url) + h + '\n</head>\n<body>\n' + b.strip() + '\n' + COUNTER + '\n</body>\n</html>\n'
 
 body = fix_links(body)
 home = page('SparkGen Studio · Leadgenerálás B2B cégeknek, garanciával',
