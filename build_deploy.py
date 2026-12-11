@@ -30,6 +30,8 @@ head = head.replace('</style>', 'html,body{margin:0}\nimg{max-width:100%}\n'
     '.facts dd{margin:0;color:var(--muted)}\n'
     '@media (max-width:640px){.facts div{grid-template-columns:1fr;gap:2px}}\n'
     '.legal a{color:var(--blue)}\n'
+    '.legal p,.legal li,.facts dd{text-align:justify;hyphens:manual}\n'
+    '@media (max-width:640px){.legal p,.legal li,.facts dd{text-align:left}}\n'
     '</style>')
 
 def meta(title, desc, url):
